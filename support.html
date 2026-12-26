@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Extractor: help and support</title>
+<meta name="description" content="How to use Design Extractor, answers to common questions, and how to get help.">
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1d1d1f; background: #f7f6f3; margin: 0; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 30px; line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 8px; }
+  h2 { font-size: 19px; margin: 36px 0 8px; }
+  p, li { margin: 0 0 12px; }
+  a { color: #3b3bd6; }
+  .lead { color: #55555a; font-size: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Design Extractor</h1>
+  <p class="lead">Screenshot any part of a website and get a prompt with its exact measurements, so the AI agent in your editor can rebuild it. It also extracts a site's whole design system.</p>
+
+  <h2>How to use it</h2>
+  <ol>
+    <li>Open a website and click the Design Extractor icon in the toolbar. The side panel opens.</li>
+    <li><strong>Capture a section:</strong> click it, point at any part of the page, press Enter. You get a cropped screenshot and a measured prompt. Give both to your AI agent.</li>
+    <li><strong>Analyze the whole site:</strong> click Analyze for colors, type, spacing, components, a 0 to 100 consistency score and exports (CSS variables, Tailwind, tokens JSON, DESIGN.md).</li>
+  </ol>
+
+  <h2>Common questions</h2>
+  <p><strong>Chrome asked for access to all sites. Why?</strong><br>
+  The extension needs to read the styles of whichever page you choose to analyze, and to download the stylesheets that page already loads. It does this only when you click Analyze or Capture a section, never in the background, and nothing is uploaded.</p>
+  <p><strong>The score or results look empty.</strong><br>
+  Pages behind bot protection or a cookie wall can show too little content. Close the banner and run it again. Closed shadow DOM, canvas and video content cannot be read.</p>
+  <p><strong>It says Chrome does not allow extensions on this page.</strong><br>
+  Chrome blocks extensions on its own pages (chrome://), the Chrome Web Store and a few other protected pages. Open a normal website.</p>
+  <p><strong>The results are for a different page.</strong><br>
+  A banner appears when you move to another tab or page. Click "Analyze this page" to refresh.</p>
+  <p><strong>Does it send my data anywhere?</strong><br>
+  No. See the <a href="./">privacy policy</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Questions, bug reports or ideas: <a href="mailto:rebelstore.com@gmail.com">rebelstore.com@gmail.com</a>. Please include the website you were on and what you expected to happen.</p>
+</main>
+</body>
+</html>
