@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Design Extractor">
+  <clipPath id="tile"><rect width="128" height="128" rx="29"/></clipPath>
+  <g clip-path="url(#tile)">
+    <rect x="0" y="0" width="64" height="128" fill="#1d1d1f"/>
+    <rect x="64" y="0" width="36" height="128" fill="#ff5c39"/>
+    <rect x="100" y="0" width="28" height="128" fill="#bec8ee"/>
+  </g>
+</svg>
