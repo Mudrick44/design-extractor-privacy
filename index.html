@@ -17,11 +17,13 @@
 <body>
 <main>
   <h1>Privacy Policy – Design Extractor</h1>
-  <p class="updated">Last updated: 26 December 2026</p>
+  <p class="updated">Last updated: 26 December 2026 (clarified what the extension handles locally)</p>
   <p>Design Extractor analyzes the visual design (colors, fonts, spacing, components) of the page you choose to analyze.</p>
   <ul>
-    <li><strong>No data collection.</strong> The extension does not collect, store, sell or transmit any personal data, browsing history or page content.</li>
-    <li><strong>Everything runs locally.</strong> Analysis happens in your browser. No analytics, no tracking, no remote servers, no remote code.</li>
+    <li><strong>What the extension handles.</strong> Only when you click Analyze or Capture a section, it reads the page you chose: its styles and layout, text and image references, its address, and, for Capture a section, a screenshot of the visible tab plus your mouse position and clicks while you pick an area. This is processed in your browser, only to build the style guide, screenshot and prompt shown in the side panel.</li>
+    <li><strong>Nothing leaves your device.</strong> This information is not sent to the developer or to anyone else, is not saved after you close the panel (the extension keeps no storage), is never sold, and is not used for advertising, analytics, profiling or any purpose other than the features above. It leaves the panel only if you choose to copy or download it.</li>
+    <li><strong>Limited Use.</strong> The use of information received through Chrome APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</li>
+    <li><strong>Everything runs locally.</strong> Analysis happens in your browser. No analytics, no tracking, no remote servers, no remote code, no account.</li>
     <li><strong>Stylesheet downloads.</strong> To read CSS hosted on other domains, the extension downloads the stylesheet files that the page itself already loads, directly from those sites, without cookies. The text is only parsed as CSS data.</li>
     <li><strong>Permissions.</strong> <code>activeTab</code> and <code>scripting</code>: read the styles of the tab you analyze. <code>sidePanel</code>: show the results. Site access (<code>&lt;all_urls&gt;</code>, optional, requested when you first click Analyze or Capture a section): needed to analyze any site you visit and download its stylesheets. It is used only when you click one of those buttons.</li>
     <li><strong>Section capture.</strong> When you click “Capture a section”, the extension shows a highlight on the page so you can pick an area, takes a screenshot of the visible tab (<code>captureVisibleTab</code>) and measures the styles of the picked area. The screenshot and measurements stay in the side panel on your device. They are never uploaded; they leave the panel only if you copy or download them.</li>
